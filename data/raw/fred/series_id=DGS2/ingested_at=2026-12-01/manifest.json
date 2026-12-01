@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "DGS2",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "DGS2",
+    "file_type": "json",
+    "observation_start": "2024-12-01"
+  },
+  "retrieved_at": "2026-12-01T11:36:55.518002+00:00",
+  "sha256": "eb29eedbffae6a9fc0771b617999046f0b9ea736b18b2e2dc5bab90ced1b8e22",
+  "n_observations": 520,
+  "observation_start": "1976-06-01",
+  "observation_end": "2026-11-27",
+  "last_updated": "2026-11-30 15:16:47-06",
+  "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",
+  "units": "Percent",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

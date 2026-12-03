@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "BAMLH0A0HYM2",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "BAMLH0A0HYM2",
+    "file_type": "json",
+    "observation_start": "2024-12-03"
+  },
+  "retrieved_at": "2026-12-03T22:01:08.347388+00:00",
+  "sha256": "cadd7ecd11a2d607a4cccc33db25ab8816bc8aee94de097ae9e2be9b5e8b44fd",
+  "n_observations": 528,
+  "observation_start": "2023-12-04",
+  "observation_end": "2026-12-02",
+  "last_updated": "2026-12-03 09:28:54-06",
+  "title": "ICE BofA US High Yield Index Option-Adjusted Spread",
+  "units": "Percent",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

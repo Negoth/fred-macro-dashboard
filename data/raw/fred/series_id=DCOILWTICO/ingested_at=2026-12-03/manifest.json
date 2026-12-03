@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "DCOILWTICO",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "DCOILWTICO",
+    "file_type": "json",
+    "observation_start": "2024-12-03"
+  },
+  "retrieved_at": "2026-12-03T22:01:18.551133+00:00",
+  "sha256": "c914724e173a8518a856e02cc88d211b9969ebf3b25b6735bdadf5109e09bdd2",
+  "n_observations": 521,
+  "observation_start": "1986-01-02",
+  "observation_end": "2026-12-01",
+  "last_updated": "2026-12-02 12:17:34-06",
+  "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+  "units": "Dollars per Barrel",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

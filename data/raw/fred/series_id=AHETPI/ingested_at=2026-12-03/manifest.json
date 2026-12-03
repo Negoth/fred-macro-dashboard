@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "AHETPI",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "AHETPI",
+    "file_type": "json",
+    "observation_start": "2024-12-03"
+  },
+  "retrieved_at": "2026-12-03T06:39:54.467611+00:00",
+  "sha256": "4babae134b1e25d3f88be58bf6cf6e4e3b5d862048fd361b47b3ce14d624a724",
+  "n_observations": 23,
+  "observation_start": "1964-01-01",
+  "observation_end": "2026-10-01",
+  "last_updated": "2026-11-06 09:40:49-06",
+  "title": "Average Hourly Earnings of Production and Nonsupervisory Employees, Total Private",
+  "units": "Dollars per Hour",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "SA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "PAYEMS",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "PAYEMS",
+    "file_type": "json",
+    "observation_start": "2024-12-03"
+  },
+  "retrieved_at": "2026-12-03T06:40:11.436627+00:00",
+  "sha256": "b2e95c82f34f5b211ee31a8a68d9c20000ecdc261d2b174727f69e84a5885000",
+  "n_observations": 23,
+  "observation_start": "1939-01-01",
+  "observation_end": "2026-10-01",
+  "last_updated": "2026-11-06 09:43:20-06",
+  "title": "All Employees, Total Nonfarm",
+  "units": "Thousands of Persons",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "SA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

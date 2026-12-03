@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "PERMIT",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "PERMIT",
+    "file_type": "json",
+    "observation_start": "2024-12-03"
+  },
+  "retrieved_at": "2026-12-03T06:40:16.319270+00:00",
+  "sha256": "8157f0d474e11ea47d4b9f4f5532f3a8ec71a234c24dda476157c1c2d62684fc",
+  "n_observations": 23,
+  "observation_start": "1960-01-01",
+  "observation_end": "2026-10-01",
+  "last_updated": "2026-11-25 09:03:26-06",
+  "title": "New Privately-Owned Housing Units Authorized in Permit-Issuing Places: Total Units",
+  "units": "Thousands of Units",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "SAAR",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

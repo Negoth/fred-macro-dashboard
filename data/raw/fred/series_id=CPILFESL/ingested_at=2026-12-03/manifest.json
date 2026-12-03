@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "CPILFESL",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "CPILFESL",
+    "file_type": "json",
+    "observation_start": "2024-12-03"
+  },
+  "retrieved_at": "2026-12-03T06:39:57.458211+00:00",
+  "sha256": "89c050db99eba66b2f94eedec5b5b4298a93f380c3aa014aca209b1b1f58450a",
+  "n_observations": 23,
+  "observation_start": "1957-01-01",
+  "observation_end": "2026-10-01",
+  "last_updated": "2026-11-10 08:13:38-06",
+  "title": "Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average",
+  "units": "Index 1982-1984=100",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "SA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

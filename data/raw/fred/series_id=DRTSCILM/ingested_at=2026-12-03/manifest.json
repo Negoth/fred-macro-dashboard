@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "DRTSCILM",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "DRTSCILM",
+    "file_type": "json",
+    "observation_start": "2024-12-03"
+  },
+  "retrieved_at": "2026-12-03T06:39:58.486268+00:00",
+  "sha256": "280913b6db66ae7d900f3d48df1bbe2a6c4cde0d9d0026a0a29ea0652be3a675",
+  "n_observations": 9,
+  "observation_start": "1990-04-01",
+  "observation_end": "2026-10-01",
+  "last_updated": "2026-11-02 13:02:14-06",
+  "title": "Net Percentage of Domestic Banks Tightening Standards for Commercial and Industrial Loans to Large and Middle-Market Firms",
+  "units": "Percent",
+  "frequency_short": "Q",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

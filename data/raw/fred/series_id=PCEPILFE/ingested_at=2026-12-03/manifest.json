@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "PCEPILFE",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "PCEPILFE",
+    "file_type": "json",
+    "observation_start": "2024-12-03"
+  },
+  "retrieved_at": "2026-12-03T06:40:14.629652+00:00",
+  "sha256": "a4e214985dd474cdf785d593c50da6d0e77897e6b7fb32a118b806bf7eb8ed1a",
+  "n_observations": 23,
+  "observation_start": "1959-01-01",
+  "observation_end": "2026-10-01",
+  "last_updated": "2026-11-25 07:42:53-06",
+  "title": "Personal Consumption Expenditures Excluding Food and Energy (Chain-Type Price Index)",
+  "units": "Index 2017=100",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "SA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

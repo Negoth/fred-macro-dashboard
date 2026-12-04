@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "WALCL",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "WALCL",
+    "file_type": "json",
+    "observation_start": "2024-12-04"
+  },
+  "retrieved_at": "2026-12-04T08:14:28.216628+00:00",
+  "sha256": "27e023902ad10960bd4c6d4b2f75f01da67fec8a27e0a76aa0fe25d5b7a837ca",
+  "n_observations": 105,
+  "observation_start": "2002-12-18",
+  "observation_end": "2026-12-02",
+  "last_updated": "2026-12-03 15:32:44-06",
+  "title": "Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level",
+  "units": "Millions of U.S. Dollars",
+  "frequency_short": "W",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

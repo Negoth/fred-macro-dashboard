@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "DGS3MO",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "DGS3MO",
+    "file_type": "json",
+    "observation_start": "2024-12-04"
+  },
+  "retrieved_at": "2026-12-04T11:28:40.680876+00:00",
+  "sha256": "b254dc20002cc8ddfd2cfbf7cdda5483bdb9f9f1fd7ee732493028476c2a558a",
+  "n_observations": 521,
+  "observation_start": "1981-09-01",
+  "observation_end": "2026-12-02",
+  "last_updated": "2026-12-03 15:16:42-06",
+  "title": "Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis",
+  "units": "Percent",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

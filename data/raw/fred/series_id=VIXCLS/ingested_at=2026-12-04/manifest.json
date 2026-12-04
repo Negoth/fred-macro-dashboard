@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "VIXCLS",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "VIXCLS",
+    "file_type": "json",
+    "observation_start": "2024-12-04"
+  },
+  "retrieved_at": "2026-12-04T11:28:47.067094+00:00",
+  "sha256": "d92dd8444bb059659a4aeda431d8d5b3e42590671b9a06cdc339437beb2634fe",
+  "n_observations": 521,
+  "observation_start": "1990-01-02",
+  "observation_end": "2026-12-02",
+  "last_updated": "2026-12-03 08:38:32-06",
+  "title": "CBOE Volatility Index: VIX",
+  "units": "Index",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

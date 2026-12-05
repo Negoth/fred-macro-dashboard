@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "DFF",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "DFF",
+    "file_type": "json",
+    "observation_start": "2024-12-05"
+  },
+  "retrieved_at": "2026-12-05T04:09:35.228722+00:00",
+  "sha256": "2197766c746d51f49aa12432ccf5664e9d72df155e1391fa93392676f5c2ca54",
+  "n_observations": 729,
+  "observation_start": "1954-07-01",
+  "observation_end": "2026-12-03",
+  "last_updated": "2026-12-04 15:16:41-06",
+  "title": "Federal Funds Effective Rate",
+  "units": "Percent",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

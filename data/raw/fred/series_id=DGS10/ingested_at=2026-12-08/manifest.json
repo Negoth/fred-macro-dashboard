@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "DGS10",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "DGS10",
+    "file_type": "json",
+    "observation_start": "2024-12-08"
+  },
+  "retrieved_at": "2026-12-08T08:03:52.517883+00:00",
+  "sha256": "f74ca41f879f2676519220fca6f11834fd21dc96d6ed0ebe7c80fafad7aa3a91",
+  "n_observations": 520,
+  "observation_start": "1962-01-02",
+  "observation_end": "2026-12-04",
+  "last_updated": "2026-12-07 15:16:42-06",
+  "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
+  "units": "Percent",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

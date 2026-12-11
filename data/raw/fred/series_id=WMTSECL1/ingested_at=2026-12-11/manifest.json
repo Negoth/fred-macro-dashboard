@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "WMTSECL1",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "WMTSECL1",
+    "file_type": "json",
+    "observation_start": "2024-12-11"
+  },
+  "retrieved_at": "2026-12-11T06:21:17.592017+00:00",
+  "sha256": "c882a658cabb2a2119a5e82cbf894bfeac62aabfd70100758b40b6a7fd2bb00e",
+  "n_observations": 105,
+  "observation_start": "2002-12-18",
+  "observation_end": "2026-12-09",
+  "last_updated": "2026-12-10 15:33:15-06",
+  "title": "Memorandum Items: Custody Holdings: Marketable U.S. Treasury Securities: Wednesday Level",
+  "units": "Millions of U.S. Dollars",
+  "frequency_short": "W",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

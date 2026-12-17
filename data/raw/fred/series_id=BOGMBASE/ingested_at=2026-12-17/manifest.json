@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "BOGMBASE",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "BOGMBASE",
+    "file_type": "json",
+    "observation_start": "2024-12-17"
+  },
+  "retrieved_at": "2026-12-17T18:11:16.900500+00:00",
+  "sha256": "2e9d682a69c0dd694b1f5c8b5f5c23b8243661ed5dfc3ab1f8d5484652482529",
+  "n_observations": 23,
+  "observation_start": "1959-01-01",
+  "observation_end": "2026-10-01",
+  "last_updated": "2026-11-24 12:01:34-06",
+  "title": "Monetary Base: Total",
+  "units": "Billions of Dollars",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

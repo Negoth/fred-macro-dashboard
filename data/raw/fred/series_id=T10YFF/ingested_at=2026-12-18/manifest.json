@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "T10YFF",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "T10YFF",
+    "file_type": "json",
+    "observation_start": "2024-12-18"
+  },
+  "retrieved_at": "2026-12-18T01:59:41.793383+00:00",
+  "sha256": "218f0e88d509ff32b53bb9c09ad0cd7f87a5cc384e5a956b445f69856523b466",
+  "n_observations": 521,
+  "observation_start": "1962-01-02",
+  "observation_end": "2026-12-16",
+  "last_updated": "2026-12-17 16:02:45-06",
+  "title": "10-Year Treasury Constant Maturity Minus Federal Funds Rate",
+  "units": "Percent",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

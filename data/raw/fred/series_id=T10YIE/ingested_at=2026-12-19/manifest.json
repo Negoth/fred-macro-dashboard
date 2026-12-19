@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "T10YIE",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "T10YIE",
+    "file_type": "json",
+    "observation_start": "2024-12-19"
+  },
+  "retrieved_at": "2026-12-19T01:56:51.705664+00:00",
+  "sha256": "730968bafed539f7baa4450ec0913ae349ca50ec779c2990ecc737e8c664ff4a",
+  "n_observations": 522,
+  "observation_start": "2003-01-02",
+  "observation_end": "2026-12-18",
+  "last_updated": "2026-12-18 16:03:40-06",
+  "title": "10-Year Breakeven Inflation Rate",
+  "units": "Percent",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

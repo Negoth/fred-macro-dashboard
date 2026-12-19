@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "DTWEXBGS",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "DTWEXBGS",
+    "file_type": "json",
+    "observation_start": "2024-12-19"
+  },
+  "retrieved_at": "2026-12-19T01:56:48.709570+00:00",
+  "sha256": "cb4f3b224beab337b81b283594542871c31dbda070fd606ab509d68016c83ea2",
+  "n_observations": 517,
+  "observation_start": "2006-01-02",
+  "observation_end": "2026-12-11",
+  "last_updated": "2026-12-14 15:17:05-06",
+  "title": "Nominal Broad U.S. Dollar Index",
+  "units": "Index Jan 2006=100",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

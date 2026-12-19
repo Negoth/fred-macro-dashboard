@@ -1,0 +1,21 @@
+{
+  "source": "yfinance",
+  "series_id": "GSPC",
+  "symbol": "^GSPC",
+  "endpoint": "https://query2.finance.yahoo.com (via yfinance)",
+  "request_params": {
+    "symbol": "^GSPC",
+    "start": "2024-12-19",
+    "interval": "1d",
+    "auto_adjust": false
+  },
+  "retrieved_at": "2026-12-19T01:56:56.513711+00:00",
+  "sha256": "bdca28c757da6c38f3762754f8db8a607e72e235c39e1fb921dc4e0b5f4152db",
+  "n_observations": 501,
+  "observation_start": "2024-12-19",
+  "observation_end": "2026-12-18",
+  "title": "S&P 500 index (daily close)",
+  "units": "Index",
+  "frequency_short": "D",
+  "license": "Yahoo Finance terms apply. Unofficial API, personal use only"
+}

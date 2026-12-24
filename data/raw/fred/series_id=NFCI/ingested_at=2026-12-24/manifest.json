@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "NFCI",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "NFCI",
+    "file_type": "json",
+    "observation_start": "2024-12-24"
+  },
+  "retrieved_at": "2026-12-24T19:21:42.962496+00:00",
+  "sha256": "c6e4e00ff4d50c686297c20ae5ed5ca9e499f303ffd20ee6eaab3b6a4efc648a",
+  "n_observations": 104,
+  "observation_start": "1971-01-08",
+  "observation_end": "2026-12-18",
+  "last_updated": "2026-12-23 07:37:16-06",
+  "title": "Chicago Fed National Financial Conditions Index",
+  "units": "Index",
+  "frequency_short": "W",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

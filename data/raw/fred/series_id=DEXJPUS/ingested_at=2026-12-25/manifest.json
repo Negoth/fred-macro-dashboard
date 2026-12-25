@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "DEXJPUS",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "DEXJPUS",
+    "file_type": "json",
+    "observation_start": "2024-12-25"
+  },
+  "retrieved_at": "2026-12-25T02:55:58.035340+00:00",
+  "sha256": "de5de98a4450223347cd718a172219f9277c4a77d4cea57b4815f2df8977719d",
+  "n_observations": 518,
+  "observation_start": "1971-01-04",
+  "observation_end": "2026-12-18",
+  "last_updated": "2026-12-21 15:16:45-06",
+  "title": "Japanese Yen to U.S. Dollar Spot Exchange Rate",
+  "units": "Japanese Yen to One U.S. Dollar",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

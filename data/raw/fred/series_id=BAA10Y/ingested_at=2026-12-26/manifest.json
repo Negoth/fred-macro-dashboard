@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "BAA10Y",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "BAA10Y",
+    "file_type": "json",
+    "observation_start": "2024-12-26"
+  },
+  "retrieved_at": "2026-12-26T02:49:06.405038+00:00",
+  "sha256": "adba5b0dd023cbedec97a1a7f845f92c0d9b5acfa8f14f3762c7e8a36eafc5dc",
+  "n_observations": 520,
+  "observation_start": "1986-01-02",
+  "observation_end": "2026-12-23",
+  "last_updated": "2026-12-24 16:03:34-06",
+  "title": "Moody's Seasoned Baa Corporate Bond Yield Relative to Yield on 10-Year Treasury Constant Maturity",
+  "units": "Percent",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

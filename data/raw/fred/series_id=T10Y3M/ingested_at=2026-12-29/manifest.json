@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "T10Y3M",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "T10Y3M",
+    "file_type": "json",
+    "observation_start": "2024-12-29"
+  },
+  "retrieved_at": "2026-12-29T04:35:36.702388+00:00",
+  "sha256": "2b47e96388f636a5db405f8ea813f1ecd972b48fe42dd05da436ce5ed12a61c8",
+  "n_observations": 521,
+  "observation_start": "1982-01-04",
+  "observation_end": "2026-12-28",
+  "last_updated": "2026-12-28 16:03:06-06",
+  "title": "10-Year Treasury Constant Maturity Minus 3-Month Treasury Constant Maturity",
+  "units": "Percent",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "RRPONTSYD",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "RRPONTSYD",
+    "file_type": "json",
+    "observation_start": "2024-12-31"
+  },
+  "retrieved_at": "2026-12-31T20:22:44.202628+00:00",
+  "sha256": "8e06f897ad19db472fa5424eb7f19c6e0cc8a8d54cd7443ef588697a91ead8d4",
+  "n_observations": 523,
+  "observation_start": "2003-02-07",
+  "observation_end": "2026-12-31",
+  "last_updated": "2026-12-31 13:02:30-06",
+  "title": "Overnight Reverse Repurchase Agreements: Treasury Securities Sold by the Federal Reserve in the Temporary Open Market Operations",
+  "units": "Billions of US Dollars",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

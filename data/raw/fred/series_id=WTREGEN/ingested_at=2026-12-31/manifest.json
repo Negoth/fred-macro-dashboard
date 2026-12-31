@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "WTREGEN",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "WTREGEN",
+    "file_type": "json",
+    "observation_start": "2024-12-31"
+  },
+  "retrieved_at": "2026-12-31T20:22:47.388174+00:00",
+  "sha256": "63615dde1b235fef412a6a0b70b762bcf27b8c0e449f4fd3febd16a08df5be0c",
+  "n_observations": 104,
+  "observation_start": "2002-12-18",
+  "observation_end": "2026-12-23",
+  "last_updated": "2026-12-28 15:35:08-06",
+  "title": "Liabilities and Capital: Liabilities: Deposits with F.R. Banks, Other Than Reserve Balances: U.S. Treasury, General Account: Week Average",
+  "units": "Millions of U.S. Dollars",
+  "frequency_short": "W",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

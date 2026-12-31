@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "ICSA",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "ICSA",
+    "file_type": "json",
+    "observation_start": "2024-12-31"
+  },
+  "retrieved_at": "2026-12-31T20:22:42.074373+00:00",
+  "sha256": "6fb896c43a948624675c8123a2714c15e31ce20153fe471ff623ea105e13952a",
+  "n_observations": 104,
+  "observation_start": "1967-01-07",
+  "observation_end": "2026-12-26",
+  "last_updated": "2026-12-31 07:35:25-06",
+  "title": "Initial Claims",
+  "units": "Number",
+  "frequency_short": "W",
+  "seasonal_adjustment_short": "SA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

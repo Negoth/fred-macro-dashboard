@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "T5YIFR",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "T5YIFR",
+    "file_type": "json",
+    "observation_start": "2024-12-31"
+  },
+  "retrieved_at": "2026-12-31T03:30:22.123625+00:00",
+  "sha256": "03e0162e7798ce3fe77c0334f978779d25bae477f9cd73eb35f798ebca011c59",
+  "n_observations": 522,
+  "observation_start": "2003-01-02",
+  "observation_end": "2026-12-30",
+  "last_updated": "2026-12-30 16:02:37-06",
+  "title": "5-Year, 5-Year Forward Inflation Expectation Rate",
+  "units": "Percent",
+  "frequency_short": "D",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

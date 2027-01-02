@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "INDPRO",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "INDPRO",
+    "file_type": "json",
+    "observation_start": "2025-01-02"
+  },
+  "retrieved_at": "2027-01-02T13:16:23.889660+00:00",
+  "sha256": "56120861c5a080a410e8312d1511953b31f2c7f72e352b0ec8fd836c5fcd2a4c",
+  "n_observations": 23,
+  "observation_start": "1919-01-01",
+  "observation_end": "2026-11-01",
+  "last_updated": "2026-12-16 08:21:09-06",
+  "title": "Industrial Production: Total Index",
+  "units": "Index 2022=100",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "SA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

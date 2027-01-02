@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "UMCSENT",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "UMCSENT",
+    "file_type": "json",
+    "observation_start": "2025-01-02"
+  },
+  "retrieved_at": "2027-01-02T13:16:30.736172+00:00",
+  "sha256": "8cad2b31ea6548d3ebc19b24e25b94879287609cd0a5ed2d05d4868340e04bbe",
+  "n_observations": 23,
+  "observation_start": "1952-11-01",
+  "observation_end": "2026-11-01",
+  "last_updated": "2026-12-18 10:40:28-06",
+  "title": "University of Michigan: Consumer Sentiment",
+  "units": "Index 1966:Q1=100",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

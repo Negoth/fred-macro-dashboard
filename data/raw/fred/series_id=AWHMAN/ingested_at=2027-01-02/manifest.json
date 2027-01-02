@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "AWHMAN",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "AWHMAN",
+    "file_type": "json",
+    "observation_start": "2025-01-02"
+  },
+  "retrieved_at": "2027-01-02T13:16:18.605185+00:00",
+  "sha256": "a93bb4b1fbc31532fb31a3dc3a7146aec3108ae6782eda8de12c7602030de5f2",
+  "n_observations": 23,
+  "observation_start": "1939-01-01",
+  "observation_end": "2026-11-01",
+  "last_updated": "2026-12-04 07:49:32-06",
+  "title": "Average Weekly Hours of Production and Nonsupervisory Employees, Manufacturing",
+  "units": "Hours",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "SA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

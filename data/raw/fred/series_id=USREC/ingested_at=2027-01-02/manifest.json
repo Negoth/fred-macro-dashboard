@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "USREC",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "USREC",
+    "file_type": "json",
+    "observation_start": "2025-01-02"
+  },
+  "retrieved_at": "2027-01-02T13:16:31.834338+00:00",
+  "sha256": "73add5e0cdc33514eaea81c0a3f428633435544e05d3d4d49fe06d014c1cae36",
+  "n_observations": 24,
+  "observation_start": "1854-12-01",
+  "observation_end": "2026-12-01",
+  "last_updated": "2027-01-01 18:02:35-06",
+  "title": "NBER based Recession Indicators for the United States from the Period following the Peak through the Trough",
+  "units": "+1 or 0",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

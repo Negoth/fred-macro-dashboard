@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "NEWORDER",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "NEWORDER",
+    "file_type": "json",
+    "observation_start": "2025-01-02"
+  },
+  "retrieved_at": "2027-01-02T13:16:24.886678+00:00",
+  "sha256": "2806d831c5acce7926936332ccade56424b9d6742543212e334762491e4bac68",
+  "n_observations": 23,
+  "observation_start": "1992-02-01",
+  "observation_end": "2026-11-01",
+  "last_updated": "2026-12-23 07:34:17-06",
+  "title": "Manufacturers' New Orders: Nondefense Capital Goods Excluding Aircraft",
+  "units": "Millions of Dollars",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "SA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

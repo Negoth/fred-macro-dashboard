@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "SAHMREALTIME",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "SAHMREALTIME",
+    "file_type": "json",
+    "observation_start": "2025-01-02"
+  },
+  "retrieved_at": "2027-01-02T13:16:29.437133+00:00",
+  "sha256": "38267cb92ec24c281b2984681e5f130fe49a29198afb79e618c52a170a53bae0",
+  "n_observations": 23,
+  "observation_start": "1959-12-01",
+  "observation_end": "2026-11-01",
+  "last_updated": "2026-12-04 07:55:26-06",
+  "title": "Real-time Sahm Rule Recession Indicator",
+  "units": "Percentage Points",
+  "frequency_short": "M",
+  "seasonal_adjustment_short": "SA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}

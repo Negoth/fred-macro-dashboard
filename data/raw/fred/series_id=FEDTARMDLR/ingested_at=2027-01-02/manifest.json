@@ -1,0 +1,21 @@
+{
+  "source": "FRED",
+  "series_id": "FEDTARMDLR",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "request_params": {
+    "series_id": "FEDTARMDLR",
+    "file_type": "json",
+    "observation_start": "2025-01-02"
+  },
+  "retrieved_at": "2027-01-02T13:16:22.904182+00:00",
+  "sha256": "b10e6607e587d2a8998e527f1f530e49b8c1f5f439e30e1187f6157b95fd4797",
+  "n_observations": 8,
+  "observation_start": "2012-01-25",
+  "observation_end": "2026-12-09",
+  "last_updated": "2026-12-09 17:25:21-06",
+  "title": "Longer Run FOMC Summary of Economic Projections for the Fed Funds Rate, Median",
+  "units": "Percent",
+  "frequency_short": "NA",
+  "seasonal_adjustment_short": "NSA",
+  "license": "https://fred.stlouisfed.org/legal/"
+}
